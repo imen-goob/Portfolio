@@ -429,6 +429,54 @@ const PROJECTS = [
     c: 3
   }
 ];
+const WEB_PROJECTS = [
+  {
+    year: "2026",
+    title: "myStore \xB7 Online Store",
+    text: "React online store with a product catalog, shopping cart and a clean, responsive shopping experience.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imen-goob/myStore",
+    site: "https://my-store-gilt.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Instagram Entry Page",
+    text: "Responsive recreation of the Instagram entry page, built to practice React components, forms and layout.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/instagram-entry-page",
+    site: "https://instagram-entry-page-1fbb.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "FIFA Web App",
+    text: "Football-themed React application inspired by FIFA, with an interactive and responsive interface.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/fifa",
+    site: "https://fifa-i7dw.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Food App",
+    text: "Food ordering interface in React: browse dishes by category and add them to an order.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/Food-App",
+    site: "https://food-app-azure-delta.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Destination App",
+    text: "Travel app in React that presents destinations in a clear, responsive layout.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/Destination-App",
+    site: "https://destination-appp.vercel.app/",
+    c: 1
+  }
+];
+WEB_PROJECTS.forEach((p) => { p.kind = "Personal project \xB7 React"; });
 const SKILLS = [
   { label: "AI & Data", c: 0, items: ["RAG", "LLM", "LangGraph", "LangChain", "ChromaDB", "FAISS", "NLP", "Transformers", "Embeddings", "Hugging Face", "Sentence Transformers", "Data Cleaning & Preprocessing", "Chunking", "TensorFlow"] },
   { label: "Frameworks", c: 1, items: ["React.js", "React Native", "Flutter", "Node.js", "NestJS", "Laravel", "Django", "TensorFlow"] },
@@ -941,7 +989,7 @@ function Row({ when, kind, title, org, text, stack, c, doc, repo, site, report }
   );
 }
 function About() {
-  return /* @__PURE__ */ React.createElement(Section, { id: "about", title: "Profile", meta: "ISIMG \xB7 Gabes, Tunisia" }, /* @__PURE__ */ React.createElement("div", { className: "about" }, /* @__PURE__ */ React.createElement("div", { className: "about-main" }, /* @__PURE__ */ React.createElement("img", { className: "about-photo", src: "docs/imen.jpg", alt: "Imen Goob", loading: "lazy", onError: (e) => { e.currentTarget.style.display = "none"; } }), /* @__PURE__ */ React.createElement("p", { className: "lead" }, "Software Engineering and Information Systems Engineering student at ISIMG, Tunisia, with a strong interest in full-stack web development, Artificial Intelligence, and cybersecurity.")), /* @__PURE__ */ React.createElement("div", { className: "about-side" }, /* @__PURE__ */ React.createElement("p", null, "I am passionate about building innovative and practical software solutions, with hands-on experience in RAG-based AI applications, web development, and secure information systems."), /* @__PURE__ */ React.createElement("p", null, "I am seeking a final-year internship (PFE) starting in 2027 to contribute to challenging projects and further develop my technical expertise."), /* @__PURE__ */ React.createElement("ul", { className: "counts" }, /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, EXPERIENCE.length), /* @__PURE__ */ React.createElement("span", null, "professional experiences")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, PROJECTS.length), /* @__PURE__ */ React.createElement("span", null, "academic projects")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, CERT_DOCS.length), /* @__PURE__ */ React.createElement("span", null, "certificates"))))));
+  return /* @__PURE__ */ React.createElement(Section, { id: "about", title: "Profile", meta: "ISIMG \xB7 Gabes, Tunisia" }, /* @__PURE__ */ React.createElement("div", { className: "about" }, /* @__PURE__ */ React.createElement("div", { className: "about-main" }, /* @__PURE__ */ React.createElement("img", { className: "about-photo", src: "docs/imen.jpg", alt: "Imen Goob", loading: "lazy", onError: (e) => { e.currentTarget.style.display = "none"; } }), /* @__PURE__ */ React.createElement("p", { className: "lead" }, "Software Engineering and Information Systems Engineering student at ISIMG, Tunisia, with a strong interest in full-stack web development, Artificial Intelligence, and cybersecurity.")), /* @__PURE__ */ React.createElement("div", { className: "about-side" }, /* @__PURE__ */ React.createElement("p", null, "I am passionate about building innovative and practical software solutions, with hands-on experience in RAG-based AI applications, web development, and secure information systems."), /* @__PURE__ */ React.createElement("p", null, "I am seeking a final-year internship (PFE) starting in 2027 to contribute to challenging projects and further develop my technical expertise."), /* @__PURE__ */ React.createElement("ul", { className: "counts" }, /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, EXPERIENCE.length), /* @__PURE__ */ React.createElement("span", null, "professional experiences")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, PROJECTS.length + WEB_PROJECTS.length), /* @__PURE__ */ React.createElement("span", null, "projects")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, CERT_DOCS.length), /* @__PURE__ */ React.createElement("span", null, "certificates"))))));
 }
 function Card({ p }) {
   const ref = useRef(null);
@@ -962,10 +1010,10 @@ function Card({ p }) {
     ref.current.style.transform = "";
     bus.set(-1);
   };
-  return /* @__PURE__ */ React.createElement("li", { ref, className: "card", style: { "--cc": cl.color }, onPointerMove: move, onMouseEnter: () => bus.set(p.c), onMouseLeave: leave }, /* @__PURE__ */ React.createElement("div", { className: "card-top" }, /* @__PURE__ */ React.createElement("span", { className: "when" }, p.year), /* @__PURE__ */ React.createElement("span", { className: "tag" }, /* @__PURE__ */ React.createElement("i", null), cl.name)), /* @__PURE__ */ React.createElement("h3", null, p.title), /* @__PURE__ */ React.createElement("div", { className: "org" }, "Academic project, ISIMG"), /* @__PURE__ */ React.createElement("p", null, p.text), /* @__PURE__ */ React.createElement(Chips, { items: p.stack }));
+  return /* @__PURE__ */ React.createElement("li", { ref, className: "card", style: { "--cc": cl.color }, onPointerMove: move, onMouseEnter: () => bus.set(p.c), onMouseLeave: leave }, /* @__PURE__ */ React.createElement("div", { className: "card-top" }, /* @__PURE__ */ React.createElement("span", { className: "when" }, p.year), /* @__PURE__ */ React.createElement("span", { className: "tag" }, /* @__PURE__ */ React.createElement("i", null), cl.name)), /* @__PURE__ */ React.createElement("h3", null, p.title), /* @__PURE__ */ React.createElement("div", { className: "org" }, p.kind || "Academic project, ISIMG"), /* @__PURE__ */ React.createElement("p", null, p.text), /* @__PURE__ */ React.createElement(Chips, { items: p.stack }), (p.repo || p.site) && React.createElement("div", { className: "actions" }, p.repo && React.createElement("a", { className: "btn sm", href: p.repo, target: "_blank", rel: "noopener noreferrer" }, React.createElement(IconGithub, null), "\u00A0GitHub"), p.site && React.createElement("a", { className: "btn sm", href: p.site, target: "_blank", rel: "noopener noreferrer" }, React.createElement(IconExt, null), "\u00A0Live site")));
 }
 function Work() {
-  return /* @__PURE__ */ React.createElement(Section, { id: "work", title: "Internships & Projects", meta: "Jun. 2025 \u2013 Jul. 2026" }, /* @__PURE__ */ React.createElement("h3", { className: "sub" }, "Internships & freelance ", /* @__PURE__ */ React.createElement("em", null, EXPERIENCE.length)), /* @__PURE__ */ React.createElement("ol", { className: "rows" }, EXPERIENCE.map((e) => /* @__PURE__ */ React.createElement(Row, { key: e.title, ...e }))), /* @__PURE__ */ React.createElement("h3", { className: "sub sub-gap" }, "Other projects ", /* @__PURE__ */ React.createElement("em", null, PROJECTS.length)), /* @__PURE__ */ React.createElement("ul", { className: "grid" }, PROJECTS.map((p) => /* @__PURE__ */ React.createElement(Card, { key: p.title, p }))));
+  return /* @__PURE__ */ React.createElement(Section, { id: "work", title: "Internships & Projects", meta: "Jun. 2025 \u2013 Jul. 2026" }, /* @__PURE__ */ React.createElement("h3", { className: "sub" }, "Internships & freelance ", /* @__PURE__ */ React.createElement("em", null, EXPERIENCE.length)), /* @__PURE__ */ React.createElement("ol", { className: "rows" }, EXPERIENCE.map((e) => /* @__PURE__ */ React.createElement(Row, { key: e.title, ...e }))), /* @__PURE__ */ React.createElement("h3", { className: "sub sub-gap" }, "React & JavaScript projects ", /* @__PURE__ */ React.createElement("em", null, WEB_PROJECTS.length)), /* @__PURE__ */ React.createElement("ul", { className: "grid" }, WEB_PROJECTS.map((p) => /* @__PURE__ */ React.createElement(Card, { key: p.title, p }))), /* @__PURE__ */ React.createElement("h3", { className: "sub sub-gap" }, "Other projects ", /* @__PURE__ */ React.createElement("em", null, PROJECTS.length)), /* @__PURE__ */ React.createElement("ul", { className: "grid" }, PROJECTS.map((p) => /* @__PURE__ */ React.createElement(Card, { key: p.title, p }))));
 }
 function Skills() {
   return /* @__PURE__ */ React.createElement(Section, { id: "skills", title: "Skills", meta: "Hover a skill to light up its cluster" }, /* @__PURE__ */ React.createElement("ul", { className: "rows skills" }, SKILLS.map((g) => /* @__PURE__ */ React.createElement("li", { key: g.label, className: "skill-row", ...hover(g.c) }, /* @__PURE__ */ React.createElement("div", { className: "when" }, g.label), /* @__PURE__ */ React.createElement("ul", { className: "chips" }, g.items.map((it) => {
