@@ -399,7 +399,110 @@ const EXPERIENCE = [
     c: 1
   }
 ];
-
+const PROJECTS = [
+  {
+    year: "2026",
+    title: "Plant Disease Detection with Deep Learning",
+    text: "Multi-class classification of plant diseases from leaf images using transfer learning (VGG16), with data augmentation and a comparison of fine-tuning strategies (accuracy, precision, recall, F1-score, confusion matrices).",
+    stack: ["Python", "TensorFlow", "Keras", "VGG16"],
+    c: 0
+  },
+  {
+    year: "2026",
+    title: "Arabic Spam Detection with NLP and Transformer Models",
+    text: "NLP pipeline for classifying Arabic tweets (spam / non-spam): text preprocessing, then comparison of TF-IDF, Word2Vec (CBOW, Skip-Gram), FastText and AraBERT (accuracy, precision, recall, F1-score, confusion matrices).",
+    stack: ["Python", "NLP", "AraBERT", "Word2Vec", "FastText", "Scikit-learn"],
+    c: 0
+  },
+  {
+    year: "2025",
+    title: "E-commerce Website \xB7 ASP.NET Core",
+    text: "Developed a complete e-commerce application featuring product catalog management, shopping cart, order and payment management, user management, and order history.",
+    stack: ["ASP.NET Core MVC", "Entity Framework Core", "SQL Server"],
+    c: 1
+  },
+  {
+    year: "2025",
+    title: "Real-Time Room Booking Mobile Application",
+    text: "Designed and developed a mobile application for real-time room reservations, including user management, reservation management, and availability tracking.",
+    stack: ["Flutter", "Dart", "Firebase", "REST API"],
+    c: 3
+  }
+];
+const WEB_PROJECTS = [
+  {
+    year: "2026",
+    title: "myStore \xB7 Online Store",
+    text: "React online store with a product catalog, shopping cart and a clean, responsive shopping experience.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/myStore",
+    site: "https://my-store-gilt.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Instagram Entry Page",
+    text: "Responsive recreation of the Instagram entry page, built to practice React components, forms and layout.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/instagram-entry-page",
+    site: "https://instagram-entry-page-1fbb.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "FIFA Web App",
+    text: "Football-themed React application inspired by FIFA, with an interactive and responsive interface.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/fifa",
+    site: "https://fifa-i7dw.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Food App",
+    text: "Food ordering interface in React: browse dishes by category and add them to an order.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/Food-App",
+    site: "https://food-app-azure-delta.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Destination App",
+    text: "Travel app in React that presents destinations in a clear, responsive layout.",
+    stack: ["React", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/Destination-App",
+    site: "https://destination-appp.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Pixel Vault \xB7 Game Library",
+    text: "Video game library built with React and Redux Toolkit: add, edit and delete games from a global store, with a retro arcade interface.",
+    stack: ["React", "Redux Toolkit", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/pixel-vault",
+    site: "https://pixel-vault-mauve.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "ContactBook",
+    text: "Contact directory in React that fetches users from a REST API with Axios, with loading and error states, live search by name and a contact counter.",
+    stack: ["React", "Axios", "JavaScript", "CSS", "Vercel"],
+    repo: "https://github.com/imengoob/ContactBook",
+    site: "https://contact-book-one-psi.vercel.app/",
+    c: 1
+  },
+  {
+    year: "2026",
+    title: "Express Backend",
+    text: "Backend project with Express.js: routes organized in separate files, GET and POST endpoints tested with Postman, and dynamic pages rendered with EJS.",
+    stack: ["Node.js", "Express.js", "EJS", "Postman"],
+    repo: "https://github.com/imengoob/Express",
+    kind: "Personal project \xB7 Node.js",
+    c: 1
+  }
+];
 WEB_PROJECTS.forEach((p) => { if (!p.kind) p.kind = "Personal project \xB7 React"; });
 const SKILLS = [
   { label: "AI & Data", c: 0, items: ["RAG", "LLM", "LangGraph", "LangChain", "ChromaDB", "FAISS", "NLP", "Transformers", "Embeddings", "Hugging Face", "Sentence Transformers", "Data Cleaning & Preprocessing", "Chunking", "TensorFlow"] },
